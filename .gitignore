@@ -1,0 +1,14 @@
+# Node modules
+node_modules/
+
+# Environment files
+.env
+
+# React build folder
+frontend/build/
+
+# Build/output folders (optional)
+dist/
+
+# macOS system files (optional)
+.DS_Store
